@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0e0c" />
+    <meta name="description" content="Panteão FC: futebol, jogadores em destaque e rankings para quem vive o jogo." />
+    <title>Panteão FC — Futebol em perspectiva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Panteão FC, início">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-name">PANTEÃO <span>FC</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a class="nav-link active" href="#inicio">Início</a>
+        <a class="nav-link" href="#destaques">Destaques</a>
+        <a class="nav-link" href="#favoritos">Favoritos</a>
+        <a class="nav-link" href="#comparar">Comparar</a>
+        <a class="nav-link" href="#rankings">Rankings</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
+      </nav>
+      <a class="header-cta" href="#rankings">Explorar o projeto <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="Bola de futebol no gramado de um estádio"></div>
+        <div class="hero-content page-width">
+          <p class="eyebrow"><span class="live-dot"></span> FUTEBOL ALÉM DO PLACAR</p>
+          <h1 id="hero-title">O jogo muda.<br /><span>As lendas ficam.</span></h1>
+          <p class="hero-copy">Uma nova forma de explorar os craques, histórias e números que fazem do futebol uma paixão sem fim.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#destaques">Conheça os craques <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#rankings">Ver rankings <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span> DA ARQUIBANCADA PARA A HISTÓRIA</div>
+        </div>
+        <div class="hero-index" aria-hidden="true"><span>01</span> / 03</div>
+      </section>
+
+      <div class="page-width">
+        <section class="intro-strip" id="sobre" aria-label="Sobre o Panteão FC">
+          <p>O futebol é feito de momentos.<br /><strong>A gente dá espaço para cada um deles.</strong></p>
+          <div class="intro-stat"><span class="stat-number">01</span><span class="stat-label">PAIXÃO<br />SEM FRONTEIRAS</span></div>
+          <div class="intro-stat"><span class="stat-number">90<span>+</span></span><span class="stat-label">MINUTOS<br />DE HISTÓRIAS</span></div>
+          <div class="intro-stat"><span class="stat-number">∞</span><span class="stat-label">JEITOS DE<br />VIVER O JOGO</span></div>
+        </section>
+
+        <section class="section featured-section" id="destaques" aria-labelledby="featured-title">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">QUEM FAZ O ESPETÁCULO</p>
+              <h2 id="featured-title">Craques em <span>destaque</span></h2>
+            </div>
+            <p class="section-description" id="player-count">Jogadores da base de dados</p>
+          </div>
+          <p class="local-data-note">Votos e comentários são salvos somente neste navegador e não são compartilhados com outros visitantes.</p>
+          <div class="player-grid" id="player-grid" aria-live="polite"></div>
+          <p class="local-vote-status" id="local-vote-status" role="status" aria-live="polite" hidden></p>
+          <p class="players-status" id="players-status" role="status" aria-live="polite">Carregando jogadores...</p>
+        </section>
+
+        <section class="section favorites-section" id="favoritos" aria-labelledby="favorites-title">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">SUA SELEÇÃO PESSOAL</p>
+              <h2 id="favorites-title">Meus <span>Favoritos</span></h2>
+            </div>
+            <p class="section-description" id="favorites-count">Salvos somente neste navegador</p>
+          </div>
+          <div class="player-grid" id="favorites-grid" aria-live="polite"></div>
+          <p class="favorites-status" id="favorites-status" role="status" aria-live="polite">Carregando favoritos...</p>
+        </section>
+
+        <section class="section comparison-section" id="comparar" aria-labelledby="comparison-title">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">DOIS CRAQUES, DUAS HISTÓRIAS</p>
+              <h2 id="comparison-title">Compare jogadores <span>lado a lado</span></h2>
+            </div>
+            <p class="section-description">Números ajudam a contar histórias, mas não definem quem é melhor.</p>
+          </div>
+          <div class="comparison-controls">
+            <label class="comparison-select">
+              <span>JOGADOR 01</span>
+              <select id="player-one-select" aria-label="Selecionar primeiro jogador" disabled>
+                <option value="">Selecione um jogador</option>
+              </select>
+            </label>
+            <span class="comparison-vs" aria-hidden="true">VS</span>
+            <label class="comparison-select">
+              <span>JOGADOR 02</span>
+              <select id="player-two-select" aria-label="Selecionar segundo jogador" disabled>
+                <option value="">Selecione um jogador</option>
+              </select>
+            </label>
+            <div class="comparison-actions">
+              <button class="comparison-button" id="swap-players" type="button" disabled>⇄ Trocar</button>
+              <button class="comparison-button comparison-clear" id="clear-comparison" type="button" disabled>Limpar</button>
+            </div>
+          </div>
+          <p class="comparison-status" id="comparison-status" role="status" aria-live="polite">Escolha dois jogadores para começar.</p>
+          <div class="comparison-result" id="comparison-result" hidden></div>
+        </section>
+
+        <section class="section rankings-section" id="rankings" aria-labelledby="rankings-title">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">NÚMEROS, OPINIÕES E MEMÓRIAS</p>
+              <h2 id="rankings-title">O futebol também se conta <span>em rankings.</span></h2>
+            </div>
+            <span class="coming-soon"><span></span> EM CONSTRUÇÃO</span>
+          </div>
+          <div class="ranking-preview">
+            <div class="ranking-cover">
+              <span class="cover-kicker">PANTEÃO FC / 001</span>
+              <div class="cover-title">OS MAIORES<br /><strong>DE TODOS<br />OS TEMPOS.</strong></div>
+              <span class="cover-foot">UMA CONVERSA QUE NUNCA TERMINA</span>
+              <span class="cover-ball" aria-hidden="true">◉</span>
+            </div>
+            <div class="ranking-list">
+              <div class="ranking-list-heading"><span>PRÉVIA DA COMUNIDADE</span><span>EM BREVE</span></div>
+              <div class="ranking-item"><span class="ranking-number">01</span><span class="ranking-initials">LM</span><span class="ranking-name">Lionel Messi<small>Argentina · Atacante</small></span><span class="ranking-arrow">↗</span></div>
+              <div class="ranking-item"><span class="ranking-number">02</span><span class="ranking-initials initials-gold">P</span><span class="ranking-name">Pelé<small>Brasil · Lenda</small></span><span class="ranking-arrow">↗</span></div>
+              <div class="ranking-item"><span class="ranking-number">03</span><span class="ranking-initials initials-blue">CR</span><span class="ranking-name">Cristiano Ronaldo<small>Portugal · Atacante</small></span><span class="ranking-arrow">↗</span></div>
+              <div class="ranking-item"><span class="ranking-number">04</span><span class="ranking-initials initials-purple">DM</span><span class="ranking-name">Diego Maradona<small>Argentina · Lenda</small></span><span class="ranking-arrow">↗</span></div>
+              <p class="ranking-footnote">Uma prévia visual — rankings interativos serão desenvolvidos em outra etapa.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-width footer-content">
+        <a class="brand footer-brand" href="#inicio" aria-label="Panteão FC, voltar ao início">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span class="brand-name">PANTEÃO <span>FC</span></span>
+        </a>
+        <p>O futebol é de todo mundo. <span>Feito por quem ama o jogo.</span></p>
+        <span class="footer-copy">PANTEÃO FC © 2026</span>
+      </div>
+    </footer>
+    <script type="module" src="js/script.js"></script>
+  </body>
+</html>

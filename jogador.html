@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0e0c" />
+    <meta name="description" content="Ficha individual do jogador no Panteão FC." />
+    <title>Ficha do jogador — Panteão FC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html#inicio" aria-label="Panteão FC, início">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-name">PANTEÃO <span>FC</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação da ficha">
+        <a class="nav-link" href="index.html#destaques">Jogadores</a>
+        <a class="nav-link" href="index.html#favoritos">Meus favoritos</a>
+        <a class="nav-link" href="#discussao">Discussão</a>
+      </nav>
+      <a class="header-cta" href="index.html#destaques">Voltar à lista <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main class="profile-page page-width">
+      <a class="profile-back-link" href="index.html#destaques">← Todos os jogadores</a>
+      <p class="players-status" id="profile-status" role="status" aria-live="polite">Carregando ficha...</p>
+      <article class="individual-profile" id="individual-profile" hidden></article>
+      <section class="discussion-section" id="discussao" aria-labelledby="discussion-title" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">CONVERSA LOCAL</p>
+            <h2 id="discussion-title">Comentários sobre <span id="discussion-player-name">este jogador</span></h2>
+          </div>
+          <p class="section-description">Só você pode ver estes comentários neste navegador.</p>
+        </div>
+        <form class="comment-form" id="comment-form">
+          <label for="comment-input">Escreva um comentário</label>
+          <textarea id="comment-input" name="comment" maxlength="500" placeholder="O que você pensa sobre este jogador?" required disabled></textarea>
+          <div class="comment-form-footer">
+            <span>Máximo de 500 caracteres · sem login</span>
+            <button type="submit" id="comment-submit" disabled>Publicar comentário <span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+        <p class="comment-status" id="comment-status" role="status" aria-live="polite" hidden></p>
+        <div class="comments-list" id="comments-list" aria-live="polite"></div>
+        <p class="comments-empty" id="comments-empty" role="status">Carregando comentários...</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-width footer-content">
+        <a class="brand footer-brand" href="index.html#inicio" aria-label="Panteão FC, início">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span class="brand-name">PANTEÃO <span>FC</span></span>
+        </a>
+        <p>O futebol é de todo mundo. <span>Feito por quem ama o jogo.</span></p>
+        <span class="footer-copy">PANTEÃO FC © 2026</span>
+      </div>
+    </footer>
+    <script type="module" src="js/jogador.js"></script>
+  </body>
+</html>
